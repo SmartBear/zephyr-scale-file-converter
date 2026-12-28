@@ -4,7 +4,7 @@
 A file converter for converting *Zephyr for Jira Server/DC* or *Xray* XML files to the *Zephyr Scale* XML file format. After the conversion, the resulting file can be imported to Zephyr Scale.
 
 ## Requirements ##
-* NodeJs 14.x
+* Node.js 22.22.2 or newer (see `.nvmrc`) and npm 12 (`npm install -g npm@12`)
 
 ## How to use ##
 1) Export a XML file from Jira with Zephyr/Xray test cases. It should be one file per project, since the test case import in Zephyr Scale is by project.
